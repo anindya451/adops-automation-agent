@@ -1,0 +1,6 @@
+__pycache__/
+*.json
+.env
+.venv/
+auth.json
+session_state.json
